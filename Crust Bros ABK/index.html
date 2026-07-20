@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crust Bros — Abdul Hakeem | Pizza, Pasta, Fast Food</title>
+  <meta name="description" content="Crust Bros on Bypass Road, Abdul Hakeem. Dine-in, Drive-through and Delivery.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ==================== NAV ==================== -->
+<nav class="nav" id="nav">
+  <div class="nav-inner container">
+    <a href="#" class="logo">Crust<span>Bros</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#why">Why Us</a></li>
+      <li><a href="#location">Location</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="cart-btn" id="cartBtn" aria-label="Open cart">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        <span class="cart-badge" id="cartBadge">0</span>
+      </button>
+      <a href="https://wa.me/923276003399" target="_blank" rel="noopener" class="nav-wa">WhatsApp</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- ==================== HERO ==================== -->
+<section class="hero">
+  <div class="hero-img-wrap">
+    <img
+      src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=1600&h=1000&fit=crop&auto=format&q=80"
+      alt="Delicious pizza"
+      class="hero-img"
+      id="heroImg"
+    >
+  </div>
+  <div class="hero-gradient"></div>
+  <div class="container hero-content">
+    <div class="hero-badge">
+      <span class="badge-star">4.0 ★</span>
+      <span class="badge-sep">·</span>
+      <span class="badge-text">40+ reviews on Google</span>
+    </div>
+    <h1 class="hero-title">Crust<br>Bros</h1>
+    <p class="hero-sub">Abdul Hakeem's go-to spot for pizza, pasta &amp; fast food — dine in, drive through, or get it delivered.</p>
+    <div class="hero-btns">
+      <a href="#menu" class="btn btn-red">Explore Menu</a>
+      <a href="https://wa.me/923276003399?text=Hi!%20I'd%20like%20to%20order." target="_blank" rel="noopener" class="btn btn-outline-white">Order on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== ABOUT ==================== -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="about-wrap">
+      <div class="about-left">
+        <span class="tag">About Us</span>
+        <h2 class="about-heading">The only spot in Abdul Hakeem where you can dine in, drive through, or get delivery — all from one kitchen.</h2>
+        <p class="about-p">Fresh food, fast service, fair prices. We keep it simple and we keep it good.</p>
+      </div>
+      <div class="about-right">
+        <div class="stat-box"><span class="stat-num">4.0</span><span class="stat-lbl">Rating</span></div>
+        <div class="stat-box"><span class="stat-num">40+</span><span class="stat-lbl">Reviews</span></div>
+        <div class="stat-box"><span class="stat-num">3</span><span class="stat-lbl">Services</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== MENU ==================== -->
+<section class="section bg-grey" id="menu">
+  <div class="container">
+    <span class="tag">Our Menu</span>
+    <h2 class="sec-heading">What we're serving today</h2>
+
+    <!-- PIZZAS -->
+    <h3 class="cat-name">Pizzas</h3>
+    <div class="grid cols-4" id="pizzaGrid">
+
+      <div class="item-card" data-name="Chicken Tikka Pizza" data-prices='{"S":650,"M":1100,"L":1600}'>
+        <div class="item-img">
+          <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600&h=450&fit=crop&auto=format&q=80" alt="Chicken Tikka Pizza" loading="lazy">
+          <span class="item-badge">Popular</span>
+        </div>
+        <div class="item-body">
+          <h4 class="item-name">Chicken Tikka Pizza</h4>
+          <p class="item-desc">Smoky tikka, mozzarella, spicy sauce on hand-tossed base</p>
+          <div class="size-row">
+            <button class="size-btn" data-size="S">S</button>
+            <button class="size-btn active" data-size="M">M</button>
+            <button class="size-btn" data-size="L">L</button>
+          </div>
+          <div class="item-bottom">
+            <span class="item-price">Rs 1,100</span>
+            <button class="add-btn">Add +</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card" data-name="Fajita Pizza" data-prices='{"S":700,"M":1150,"L":1650}'>
+        <div class="item-img">
+          <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=600&h=450&fit=crop&auto=format&q=80" alt="Fajita Pizza" loading="lazy">
+        </div>
+        <div class="item-body">
+          <h4 class="item-name">Fajita Pizza</h4>
+          <p class="item-desc">Grilled fajita chicken, bell peppers, onions, cheese blend</p>
+          <div class="size-row">
+            <button class="size-btn" data-size="S">S</button>
+            <button class="size-btn active" data-size="M">M</button>
+            <button class="size-btn" data-size="L">L</button>
+          </div>
+          <div class="item-bottom">
+            <span class="item-price">Rs 1,150</span>
+            <button class="add-btn">Add +</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card" data-name="Behari Boti Pizza" data-prices='{"S":700,"M":1200,"L":1700}'>
+        <div class="item-img">
+          <img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?w=600&h=450&fit=crop&auto=format&q=80" alt="Behari Boti Pizza" loading="lazy">
+        </div>
+        <div class="item-body">
+          <h4 class="item-name">Behari Boti Pizza</h4>
+          <p class="item-desc">Tender behari boti, caramelized onions, cheddar, signature spice</p>
+          <div class="size-row">
+            <button class="size-btn" data-size="S">S</button>
+            <button class="size-btn active" data-size="M">M</button>
+            <button class="size-btn" data-size="L">L</button>
+          </div>
+          <div class="item-bottom">
+            <span class="item-price">Rs 1,200</span>
+            <button class="add-btn">Add +</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card" data-name="Cheese Lovers Pizza" data-prices='{"S":750,"M":1250,"L":1750}'>
+        <div class="item-img">
+          <img src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?w=600&h=450&fit=crop&auto=format&q=80" alt="Cheese Lovers Pizza" loading="lazy">
+        </div>
+        <div class="item-body">
+          <h4 class="item-name">Cheese Lovers Pizza</h4>
+          <p class="item-desc">Triple cheese overload — mozzarella, cheddar, parmigiano</p>
+          <div class="size-row">
+            <button class="size-btn" data-size="S">S</button>
+            <button class="size-btn active" data-size="M">M</button>
+            <button class="size-btn" data-size="L">L</button>
+          </div>
+          <div class="item-bottom">
+            <span class="item-price">Rs 1,250</span>
+            <button class="add-btn">Add +</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- DEALS -->
+    <h3 class="cat-name">Deals</h3>
+    <div class="grid cols-3">
+
+      <div class="item-card" data-name="Deal 1 (Solo)" data-prices='{"default":899}'>
+        <div class="item-img">
+          <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&h=450&fit=crop&auto=format&q=80" alt="Deal 1 — Solo" loading="lazy">
+          <span class="item-badge">Best Value</span>
+        </div>
+        <div class="item-body">
+          <h4 class="item-name">Deal 1 — Solo</h4>
+          <p class="item-desc">1 burger + fries + drink</p>
+          <div class="item-bottom">
+            <span class="item-price">Rs 899</span>
+            <button class="add-btn">Add +</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card" data-name="Deal 2 (Couple)" data-prices='{"default":1599}'>
+        <div class="item-img">
+          <img src="https://images.unsplash.com/photo-1551782450-a2132b4ba21d?w=600&h=450&fit=crop&auto=format&q=80" alt="Deal 2 — Couple" loading="lazy">
+        </div>
+        <div class="item-body">
+          <h4 class="item-name">Deal 2 — Couple</h4>
+          <p class="item-desc">2 burgers + 2 fries + 2 drinks</p>
+          <div class="item-bottom">
+            <span class="item-price">Rs 1,599</span>
+            <button class="add-btn">Add +</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card" data-name="Deal 3 (Family)" data-prices='{"default":2499}'>
+        <div class="item-img">
+          <img src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?w=600&h=450&fit=crop&auto=format&q=80" alt="Deal 3 — Family" loading="lazy">
+          <span class="item-badge item-badge--red">Real Deal</span>
+        </div>
+        <div class="item-body">
+          <h4 class="item-name">Deal 3 — Family</h4>
+          <p class="item-desc">1 large pizza + 2 burgers + 4 drinks + fries</p>
+          <div class="item-bottom">
+            <span class="item-price">Rs 2,499</span>
+            <button class="add-btn">Add +</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- PASTA -->
+    <h3 class="cat-name">Pasta</h3>
+    <div class="grid cols-3">
+
+      <div class="item-card" data-name="Crunchy Pasta" data-prices='{"default":850}'>
+        <div class="item-img">
+          <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=600&h=450&fit=crop&auto=format&q=80" alt="Crunchy Pasta" loading="lazy">
+          <span class="item-badge item-badge--red">Real Item</span>
+        </div>
+        <div class="item-body">
+          <h4 class="item-name">Crunchy Pasta</h4>
+          <p class="item-desc">Crispy chicken, penne pasta, creamy sauce with a crunch</p>
+          <div class="item-bottom">
+            <span class="item-price">Rs 850</span>
+            <button class="add-btn">Add +</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card" data-name="White Sauce Pasta" data-prices='{"default":900}'>
+        <div class="item-img">
+          <img src="https://images.unsplash.com/photo-1645112411341-6c4fd023714a?w=600&h=450&fit=crop&auto=format&q=80" alt="White Sauce Pasta" loading="lazy">
+        </div>
+        <div class="item-body">
+          <h4 class="item-name">White Sauce Pasta</h4>
+          <p class="item-desc">Creamy bechamel, mushrooms, grilled chicken, herbs</p>
+          <div class="item-bottom">
+            <span class="item-price">Rs 900</span>
+            <button class="add-btn">Add +</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card" data-name="Red Sauce Pasta" data-prices='{"default":850}'>
+        <div class="item-img">
+          <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=600&h=450&fit=crop&auto=format&q=80" alt="Red Sauce Pasta" loading="lazy">
+        </div>
+        <div class="item-body">
+          <h4 class="item-name">Red Sauce Pasta</h4>
+          <p class="item-desc">Tangy marinara, spicy chicken chunks, parmesan finish</p>
+          <div class="item-bottom">
+            <span class="item-price">Rs 850</span>
+            <button class="add-btn">Add +</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- FAST FOOD -->
+    <h3 class="cat-name">Fast Food</h3>
+    <div class="grid cols-4">
+
+      <div class="item-card" data-name="Zinger Burger" data-prices='{"default":550}'>
+        <div class="item-img">
+          <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=600&h=450&fit=crop&auto=format&q=80" alt="Zinger Burger" loading="lazy">
+        </div>
+        <div class="item-body">
+          <h4 class="item-name">Zinger Burger</h4>
+          <p class="item-desc">Crispy fried chicken fillet, mayo, lettuce, classic bun</p>
+          <div class="item-bottom">
+            <span class="item-price">Rs 550</span>
+            <button class="add-btn">Add +</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card" data-name="Chicken Roll" data-prices='{"default":350}'>
+        <div class="item-img">
+          <img src="https://images.unsplash.com/photo-1626700051175-6818013e1d4f?w=600&h=450&fit=crop&auto=format&q=80" alt="Chicken Roll" loading="lazy">
+        </div>
+        <div class="item-body">
+          <h4 class="item-name">Chicken Roll</h4>
+          <p class="item-desc">Spiced chicken in a paratha wrap, chutney on the side</p>
+          <div class="item-bottom">
+            <span class="item-price">Rs 350</span>
+            <button class="add-btn">Add +</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card" data-name="Loaded Fries" data-prices='{"default":450}'>
+        <div class="item-img">
+          <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600&h=450&fit=crop&auto=format&q=80" alt="Loaded Fries" loading="lazy">
+        </div>
+        <div class="item-body">
+          <h4 class="item-name">Loaded Fries</h4>
+          <p class="item-desc">Crispy fries with cheese sauce, jalapenos, chicken</p>
+          <div class="item-bottom">
+            <span class="item-price">Rs 450</span>
+            <button class="add-btn">Add +</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card" data-name="Chicken Wings" data-prices='{"default":650}'>
+        <div class="item-img">
+          <img src="https://images.unsplash.com/photo-1567620832903-9fc6debc209f?w=600&h=450&fit=crop&auto=format&q=80" alt="Chicken Wings" loading="lazy">
+        </div>
+        <div class="item-body">
+          <h4 class="item-name">Chicken Wings</h4>
+          <p class="item-desc">6-piece crispy wings, tossed in your choice of sauce</p>
+          <div class="item-bottom">
+            <span class="item-price">Rs 650</span>
+            <button class="add-btn">Add +</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- BEVERAGES -->
+    <h3 class="cat-name">Beverages</h3>
+    <div class="grid cols-2">
+
+      <div class="item-card" data-name="Soft Drinks" data-prices='{"default":120}'>
+        <div class="item-img">
+          <img src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?w=600&h=450&fit=crop&auto=format&q=80" alt="Soft Drinks" loading="lazy">
+        </div>
+        <div class="item-body">
+          <h4 class="item-name">Soft Drinks</h4>
+          <p class="item-desc">Cola, Sprite, Fanta — chilled and ready</p>
+          <div class="item-bottom">
+            <span class="item-price">Rs 120</span>
+            <button class="add-btn">Add +</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card" data-name="Fresh Juice" data-prices='{"default":200}'>
+        <div class="item-img">
+          <img src="https://images.unsplash.com/photo-1621506289937-a8e4df240d0b?w=600&h=450&fit=crop&auto=format&q=80" alt="Fresh Juice" loading="lazy">
+        </div>
+        <div class="item-body">
+          <h4 class="item-name">Fresh Juice</h4>
+          <p class="item-desc">Seasonal fresh-squeezed juice — ask for today's flavor</p>
+          <div class="item-bottom">
+            <span class="item-price">Rs 200</span>
+            <button class="add-btn">Add +</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ==================== WHY US ==================== -->
+<section class="section" id="why">
+  <div class="container">
+    <span class="tag">Why Choose Us</span>
+    <h2 class="sec-heading">What makes us different</h2>
+    <div class="grid cols-3">
+      <div class="feature-card">
+        <div class="feature-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#FF3D2E" stroke-width="1.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+        </div>
+        <h4 class="feature-title">Fast Delivery</h4>
+        <p class="feature-desc">Order on WhatsApp and get your food delivered fast to your doorstep.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#FF3D2E" stroke-width="1.5"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+        </div>
+        <h4 class="feature-title">Drive-through</h4>
+        <p class="feature-desc">The only drive-thru in Abdul Hakeem — pull up, grab your order, drive off.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#FF3D2E" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <h4 class="feature-title">Fresh Ingredients</h4>
+        <p class="feature-desc">Every dish made with quality ingredients — taste the difference.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== LOCATION ==================== -->
+<section class="section bg-grey" id="location">
+  <div class="container">
+    <div class="loc-wrap">
+      <div class="loc-left">
+        <span class="tag">Find Us</span>
+        <h2 class="sec-heading">Visit or order online</h2>
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d54847.338!2d71.8!3d30.55!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x393b55b2f1b!2sAbdul+Hakim!5e0!3m2!1sen!2spk!4v1"
+          width="100%" height="360" style="border:0;border-radius:14px" allowfullscreen="" loading="lazy" title="Location map">
+        </iframe>
+      </div>
+      <div class="loc-right">
+        <div class="loc-card">
+          <span class="loc-lbl">Address</span>
+          <p>Bypass Road, Abdul Hakim, Pakistan</p>
+        </div>
+        <div class="loc-card">
+          <span class="loc-lbl">Plus Code</span>
+          <p>H42G+GG Abdul Hakim</p>
+        </div>
+        <div class="loc-card">
+          <span class="loc-lbl">Hours</span>
+          <p>10 AM — 12 AM Daily</p>
+        </div>
+        <a href="https://www.google.com/maps/search/?api=1&query=H42G%2BGG+Abdul+Hakim+Pakistan" target="_blank" rel="noopener" class="btn btn-red loc-btn">Get Directions</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== FOOTER ==================== -->
+<footer class="footer" id="contact">
+  <div class="container">
+    <div class="foot-wrap">
+      <div class="foot-col">
+        <p class="foot-logo">Crust<span>Bros</span></p>
+        <p class="foot-desc">Abdul Hakeem's go-to spot for pizza, pasta &amp; fast food.</p>
+        <div class="foot-badges">
+          <span class="fbadge">Dine-in</span>
+          <span class="fbadge fbadge--red">Drive-through</span>
+          <span class="fbadge">Delivery</span>
+        </div>
+      </div>
+      <div class="foot-col">
+        <h5 class="foot-heading">Contact</h5>
+        <a href="tel:+923276003399" class="foot-link">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          +92 327 6003399
+        </a>
+        <a href="https://wa.me/923276003399" target="_blank" rel="noopener" class="foot-link foot-link--green">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          WhatsApp Us
+        </a>
+      </div>
+      <div class="foot-col">
+        <h5 class="foot-heading">Quick Links</h5>
+        <a href="#menu" class="foot-link">Menu</a>
+        <a href="#why" class="foot-link">Why Us</a>
+        <a href="#location" class="foot-link">Location</a>
+      </div>
+    </div>
+    <div class="foot-bar"><p>&copy; 2026 Crust Bros — Abdul Hakeem. All rights reserved.</p></div>
+  </div>
+</footer>
+
+<!-- ==================== CART DRAWER ==================== -->
+<div class="cart-overlay" id="cartOverlay"></div>
+<aside class="cart-drawer" id="cartDrawer">
+  <div class="cd-header">
+    <h3>Your Order</h3>
+    <button class="cd-close" id="cdClose" aria-label="Close">&times;</button>
+  </div>
+  <div class="cd-body" id="cdBody">
+    <p class="cd-empty" id="cdEmpty">Your cart is empty. Add items from the menu to get started.</p>
+  </div>
+  <div class="cd-footer" id="cdFooter" style="display:none">
+    <div class="cd-total"><span>Total</span><strong id="cdTotal">Rs 0</strong></div>
+    <div class="cd-form">
+      <div class="cd-field">
+        <label for="inpName">Your Name</label>
+        <input type="text" id="inpName" placeholder="e.g. Ahmed" autocomplete="name">
+      </div>
+      <div class="cd-field">
+        <label for="inpPhone">Phone Number</label>
+        <input type="tel" id="inpPhone" placeholder="e.g. 0300 1234567" autocomplete="tel">
+      </div>
+      <div class="cd-field">
+        <label for="inpAddr">Delivery Address <span class="label-light">(skip if pickup)</span></label>
+        <textarea id="inpAddr" rows="2" placeholder="Street, area, landmark..."></textarea>
+      </div>
+    </div>
+    <button class="btn btn-wa cd-wa" id="cdWa">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Order via WhatsApp
+    </button>
+    <button class="cd-clear" id="cdClear">Clear Cart</button>
+  </div>
+</aside>
+
+<!-- ==================== TOAST ==================== -->
+<div class="toast" id="toast"><span class="toast-ok">&#10003;</span> <span id="toastMsg"></span></div>
+
+<!-- ==================== BACK TO TOP ==================== -->
+<button class="btt" id="btt" aria-label="Back to top">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
+</button>
+
+<script src="js/main.js"></script>
+</body>
+</html>
